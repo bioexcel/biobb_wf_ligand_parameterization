@@ -6,7 +6,7 @@ channels:
 dependencies:
   - biobb_io==5.3.1
   - biobb_chemistry==5.3.0
-  - jupyterlab=3.6
-  - nodejs=16
-  - ipywidgets=7
-  - nglview
+  # ambertools 26 ships a dangling bin/amber.conda symlink that crashes
+  # `mamba clean` (run by repo2docker); see conda-forge/ambertools-feedstock#193
+  - ambertools<26
+  - molviewspec>=1.8
