@@ -26,6 +26,8 @@ biobb_wf_ligand_parameterization/notebooks/*.web*.ipynb
 biobb_wf_ligand_parameterization/notebooks/*.docs.ipynb
 biobb_wf_ligand_parameterization/docs/notebooks
 biobb_wf_ligand_parameterization/html/biobb_wf_ligand_parameterization.web.ipynb
+biobb_wf_ligand_parameterization/notebooks/*.inp
+biobb_wf_ligand_parameterization/notebooks/*.par
 *.old.ipynb
 *.bk.ipynb
 \#*\#
