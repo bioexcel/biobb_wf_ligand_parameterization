@@ -4,8 +4,8 @@ channels:
   - bioconda
   - nodefaults
 dependencies:
-  - biobb_io==5.3.1
-  - biobb_chemistry==5.3.0
+  - biobb_io==5.4.0
+  - biobb_chemistry==5.4.0
   # ambertools 26 ships a dangling bin/amber.conda symlink that crashes
   # `mamba clean` (run by repo2docker); see conda-forge/ambertools-feedstock#193
   - ambertools<26
